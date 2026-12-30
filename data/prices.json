@@ -1,139 +1,139 @@
 {
-  "as_of": "2026-12-29",
-  "generated_at": "2026-12-29T13:12:15+0900",
+  "as_of": "2026-12-30",
+  "generated_at": "2026-12-30T11:39:41+0900",
   "note": "as_of は取得できた最新の営業日。stale に載った銘柄はそれより古い日付のデータ",
   "stale": [],
   "indices": [
     {
       "name": "日経平均",
       "code": null,
-      "date": "2026-12-29",
-      "close": 60495.4,
-      "prev_close": 59947.3,
-      "change": 548.2,
-      "pct": 0.91,
+      "date": "2026-12-30",
+      "close": 60943.3,
+      "prev_close": 60755.8,
+      "change": 187.5,
+      "pct": 0.31,
       "source": "yfinance"
     }
   ],
   "stocks": [
     {
-      "name": "マクニカHD",
-      "code": "3132",
-      "date": "2026-12-29",
-      "close": 3916.0,
-      "prev_close": 3766.0,
-      "change": 150.0,
-      "pct": 3.98,
-      "source": "yfinance"
-    },
-    {
-      "name": "TDK",
-      "code": "6762",
-      "date": "2026-12-29",
-      "close": 2727.0,
-      "prev_close": 2645.5,
-      "change": 81.5,
-      "pct": 3.08,
-      "source": "yfinance"
-    },
-    {
-      "name": "日本精工NSK",
-      "code": "6471",
-      "date": "2026-12-29",
-      "close": 1113.5,
-      "prev_close": 1089.5,
-      "change": 24.0,
-      "pct": 2.2,
-      "source": "yfinance"
-    },
-    {
-      "name": "ENEOS HD",
-      "code": "5020",
-      "date": "2026-12-29",
-      "close": 1244.0,
-      "prev_close": 1221.0,
-      "change": 23.0,
-      "pct": 1.88,
-      "source": "yfinance"
-    },
-    {
       "name": "三井物産",
       "code": "8031",
-      "date": "2026-12-29",
-      "close": 4869.0,
-      "prev_close": 4811.0,
-      "change": 58.0,
-      "pct": 1.21,
-      "source": "yfinance"
-    },
-    {
-      "name": "ヘリオステクノHD",
-      "code": "6927",
-      "date": "2026-12-29",
-      "close": 920.0,
-      "prev_close": 910.0,
-      "change": 10.0,
-      "pct": 1.1,
-      "source": "yfinance"
-    },
-    {
-      "name": "江崎グリコ",
-      "code": "2206",
-      "date": "2026-12-29",
-      "close": 5154.0,
-      "prev_close": 5196.0,
-      "change": -42.0,
-      "pct": -0.81,
-      "source": "yfinance"
-    },
-    {
-      "name": "ダイセル",
-      "code": "4202",
-      "date": "2026-12-29",
-      "close": 1646.0,
-      "prev_close": 1633.5,
-      "change": 12.5,
-      "pct": 0.77,
-      "source": "yfinance"
-    },
-    {
-      "name": "サトーHD",
-      "code": "6287",
-      "date": "2026-12-29",
-      "close": 2629.0,
-      "prev_close": 2617.0,
-      "change": 12.0,
-      "pct": 0.46,
-      "source": "yfinance"
-    },
-    {
-      "name": "クボタ",
-      "code": "6326",
-      "date": "2026-12-29",
-      "close": 2564.0,
-      "prev_close": 2559.0,
-      "change": 5.0,
-      "pct": 0.2,
+      "date": "2026-12-30",
+      "close": 4967.0,
+      "prev_close": 4875.0,
+      "change": 92.0,
+      "pct": 1.89,
       "source": "yfinance"
     },
     {
       "name": "日清食品HD",
       "code": "2897",
-      "date": "2026-12-29",
-      "close": 2848.0,
-      "prev_close": 2843.0,
-      "change": 5.0,
-      "pct": 0.18,
+      "date": "2026-12-30",
+      "close": 2891.5,
+      "prev_close": 2853.5,
+      "change": 38.0,
+      "pct": 1.33,
+      "source": "yfinance"
+    },
+    {
+      "name": "ENEOS HD",
+      "code": "5020",
+      "date": "2026-12-30",
+      "close": 1262.0,
+      "prev_close": 1247.5,
+      "change": 14.5,
+      "pct": 1.16,
+      "source": "yfinance"
+    },
+    {
+      "name": "ダイセル",
+      "code": "4202",
+      "date": "2026-12-30",
+      "close": 1670.0,
+      "prev_close": 1652.5,
+      "change": 17.5,
+      "pct": 1.06,
       "source": "yfinance"
     },
     {
       "name": "ワコールHD",
       "code": "3591",
-      "date": "2026-12-29",
-      "close": 3607.0,
-      "prev_close": 3602.0,
-      "change": 5.0,
-      "pct": 0.14,
+      "date": "2026-12-30",
+      "close": 3646.0,
+      "prev_close": 3610.0,
+      "change": 36.0,
+      "pct": 1.0,
+      "source": "yfinance"
+    },
+    {
+      "name": "ヘリオステクノHD",
+      "code": "6927",
+      "date": "2026-12-30",
+      "close": 917.0,
+      "prev_close": 923.0,
+      "change": -6.0,
+      "pct": -0.65,
+      "source": "yfinance"
+    },
+    {
+      "name": "TDK",
+      "code": "6762",
+      "date": "2026-12-30",
+      "close": 2717.0,
+      "prev_close": 2733.5,
+      "change": -16.5,
+      "pct": -0.6,
+      "source": "yfinance"
+    },
+    {
+      "name": "サトーHD",
+      "code": "6287",
+      "date": "2026-12-30",
+      "close": 2649.0,
+      "prev_close": 2639.0,
+      "change": 10.0,
+      "pct": 0.38,
+      "source": "yfinance"
+    },
+    {
+      "name": "日本精工NSK",
+      "code": "6471",
+      "date": "2026-12-30",
+      "close": 1118.5,
+      "prev_close": 1115.0,
+      "change": 3.5,
+      "pct": 0.31,
+      "source": "yfinance"
+    },
+    {
+      "name": "マクニカHD",
+      "code": "3132",
+      "date": "2026-12-30",
+      "close": 3912.0,
+      "prev_close": 3921.0,
+      "change": -9.0,
+      "pct": -0.23,
+      "source": "yfinance"
+    },
+    {
+      "name": "江崎グリコ",
+      "code": "2206",
+      "date": "2026-12-30",
+      "close": 5194.0,
+      "prev_close": 5185.0,
+      "change": 9.0,
+      "pct": 0.17,
+      "source": "yfinance"
+    },
+    {
+      "name": "クボタ",
+      "code": "6326",
+      "date": "2026-12-30",
+      "close": 2567.0,
+      "prev_close": 2571.0,
+      "change": -4.0,
+      "pct": -0.16,
       "source": "yfinance"
     }
   ],
