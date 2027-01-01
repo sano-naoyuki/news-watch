@@ -1,19 +1,17 @@
 {
   "as_of": "2026-12-30",
-  "generated_at": "2026-12-31T11:35:04+0900",
+  "generated_at": "2027-01-01T11:41:28+0900",
   "note": "as_of は取得できた最新の営業日。stale に載った銘柄はそれより古い日付のデータ",
-  "stale": [
-    "日経平均"
-  ],
+  "stale": [],
   "indices": [
     {
       "name": "日経平均",
       "code": null,
-      "date": "2026-12-29",
-      "close": 60755.8,
-      "prev_close": 59947.3,
-      "change": 808.5,
-      "pct": 1.35,
+      "date": "2026-12-30",
+      "close": 61060.5,
+      "prev_close": 60755.8,
+      "change": 304.7,
+      "pct": 0.5,
       "source": "yfinance"
     }
   ],
